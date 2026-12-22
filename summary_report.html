@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Звіт з чисельного аналізу (SciPy)</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; color: #222; }
+        h1, h2 { color: #1b3a57; }
+        table { border-collapse: collapse; width: 100%; margin: 15px 0; }
+        th, td { border: 1px solid #ccc; padding: 8px 12px; text-align: left; }
+        th { background-color: #eef3f8; }
+        .chart { margin: 20px 0; text-align: center; }
+        .chart img { max-width: 90%; border: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <h1>Підсумковий звіт чисельного аналізу (SciPy)</h1>
+    <h2>1. Нелінійна апроксимація</h2>
+    <table>
+        <tr><th>Параметр</th><th>Значення</th></tr>
+        <tr><td>A</td><td>4.5520</td></tr>
+        <tr><td>b</td><td>0.2218</td></tr>
+        <tr><td>omega</td><td>1.5922</td></tr>
+        <tr><td>phi</td><td>0.3024</td></tr>
+        <tr><td>c</td><td>1.1939</td></tr>
+        <tr><td>Коефіцієнт детермінації R²</td><td>0.99663</td></tr>
+        <tr><td>RMSE</td><td>0.09186</td></tr>
+    </table>
+
+    <h2>2. Чисельне інтегрування на [0.0; 6.0]</h2>
+    <table>
+        <tr><th>Метод</th><th>Значення інтеграла</th></tr>
+        <tr><td>SciPy quad (похибка 1.12e-13)</td><td>6.48549</td></tr>
+        <tr><td>Метод трапецій (trapezoid)</td><td>6.52521</td></tr>
+        <tr><td>Абсолютна різниця</td><td>0.03972</td></tr>
+    </table>
+
+    <h2>3. Розв'язання ОДР dy/dt = -k·y + sin(t)</h2>
+    <table>
+        <tr><th>Показник</th><th>Значення</th></tr>
+        <tr><td>Початкова умова y(0)</td><td>2.0</td></tr>
+        <tr><td>Коефіцієнт k</td><td>0.5</td></tr>
+        <tr><td>Інтервал [0; t_end]</td><td>[0; 10.0]</td></tr>
+        <tr><td>Мінімальне значення y</td><td>-0.7448</td></tr>
+        <tr><td>Максимальне значення y</td><td>2.0000</td></tr>
+        <tr><td>Кінцеве значення y(t_end)</td><td>0.4726</td></tr>
+    </table>
+
+    <h2>4. Графічні результати</h2>
+    <div class="chart"><img src="plot_interp_approx.png" alt="plot_interp_approx.png"></div><div class="chart"><img src="plot_integration.png" alt="plot_integration.png"></div><div class="chart"><img src="plot_ode.png" alt="plot_ode.png"></div>
+</body>
+</html>
